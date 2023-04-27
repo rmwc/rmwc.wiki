@@ -1,7 +1,7 @@
 # We are working on 
 https://github.com/rmwc/rmwc/issues/799
 
-Near term: 
+## Near term: 
 
-Brett
+### Brett
 - https://github.com/rmwc/rmwc/issues/884
